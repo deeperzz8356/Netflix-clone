@@ -1,53 +1,17 @@
+# Netflix-inspired landing page
 
-# Netflix Clone 🎬
+A static landing-page exercise built with HTML and CSS. This project is not affiliated with Netflix.
 
-A responsive Netflix homepage clone built with HTML and CSS, featuring smooth animations and pixel-perfect design.
+![Page screenshot](netflix/ss1.PNG)
 
-<img width="1365" height="568" alt="image" src="https://github.com/user-attachments/assets/4e9f91c8-20dc-41b3-87c8-da0c70e95fc0" />
+## Preview
 
+From the repository root, with Python installed:
 
-
-## ✨ Features
-
-- Responsive Netflix UI replica
-- Hero banner with featured content
-- Horizontal scrolling movie rows
-- Smooth hover animations
-- Mobile-first responsive design
-- Cross-browser compatible
-
-## 🛠️ Tech Stack
-
-- **HTML5** - Semantic markup
-- **CSS3** - Styling, animations, Grid & Flexbox
-- **Google Fonts** - Typography
-
-
-## 📂 Project Structure
-
-```
-netflix-clone/
-├── index.html          # Main page
-├── css/
-│   └── style.css       # All styles
-├── images/             # Movie posters & assets
-└── README.md
+```bash
+python -m http.server 8000
 ```
 
-## 🎯 What I Built
+Open `http://localhost:8000/netflix/index.html`.
 
-- Netflix's homepage layout with CSS Grid
-- Responsive movie carousels using Flexbox
-- Smooth CSS animations and hover effects
-- Mobile-responsive design (320px to 4K)
-
-
-
-## 🤝 Contributing
-
-Feel free to fork this project and submit pull requests!
-
-
-⭐ **Star this repo if you found it helpful!**
-
-**Built with ❤️ using HTML & CSS**
+The page includes a hero section, media sections, and an FAQ layout. Buttons and form fields are part of the static interface; streaming and account functionality are not implemented here. One video in the HTML references a local Windows path and will not load on other machines. Preview has not been independently tested.
